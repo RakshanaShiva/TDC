@@ -1,4 +1,3 @@
-
 #include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
@@ -119,7 +118,6 @@ void showLiveMonitor(
   display.print(temperature, 1);
   display.print(" C");
 
-  display.drawLine(0, 53, 127, 53, SSD1306_WHITE);
 
   display.setCursor(5, 56);
   display.print("PUMP");
@@ -178,9 +176,6 @@ void showPlantHealth(
 
   display.setCursor(76, 41);
   display.print("AUTO");
-
-  display.drawLine(0, 53, 127, 53, SSD1306_WHITE);
-
   display.setCursor(5, 56);
   display.print("SAFETY");
 
@@ -218,7 +213,7 @@ void setup() {
   display.println("AQUAROOT");
 
   display.setCursor(25, 39);
-  display.println("SYSTEM READY");
+  display.println("Starting...");
 
   display.display();
 
